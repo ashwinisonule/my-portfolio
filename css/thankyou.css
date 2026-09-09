@@ -1,0 +1,78 @@
+.thankyou{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 20px;
+background:#f8fff9;
+}
+
+.thank-box{
+max-width:700px;
+background:#fff;
+padding:50px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+animation:fadeUp .8s ease;
+}
+
+.thank-box i{
+font-size:90px;
+color:#16a34a;
+margin-bottom:20px;
+}
+
+.thank-box h1{
+font-size:44px;
+margin-bottom:20px;
+color:#222;
+}
+
+.thank-box p{
+font-size:18px;
+line-height:1.8;
+color:#666;
+margin-bottom:35px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+.thank-box{
+padding:35px 25px;
+}
+
+.thank-box h1{
+font-size:32px;
+}
+
+.thank-box p{
+font-size:16px;
+}
+
+.thank-box i{
+font-size:70px;
+}
+
+}

@@ -1,0 +1,1465 @@
+/* =====================================================
+   ABOUT PAGE
+===================================================== */
+
+.about {
+    width: 100%;
+    padding: 110px 8% 80px;
+    background: #2b2858;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   COMMON TITLE
+===================================================== */
+
+.title {
+    text-align: center;
+    margin-bottom: 1px;
+}
+
+.title p {
+    font-size: 25px;
+    color: #cfcfcf;
+    margin-left: 120px;
+}
+
+
+/* =====================================================
+   ABOUT CONTAINER
+===================================================== */
+
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+
+/* =====================================================
+   ABOUT IMAGE
+===================================================== */
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+
+    transform: translate(100px, 50px) scale(1.6);
+
+    border: none;
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   ABOUT CONTENT
+===================================================== */
+
+.about-content {
+    flex: 1.3;
+    padding: 40px;
+    border-radius: 25px;
+    margin-left: 70px;
+}
+
+.about-content h2 {
+    color: #ffffff;
+    margin: -45px 0 20px;
+    font-size: 35px;
+    padding: 10px 1%;
+}
+
+.about-content h2 span {
+    margin: 0;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.01;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f8cff 0%,
+        #8b5cf6 50%,
+        #e45bc4 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.about-content p {
+    color: #cfcfcf;
+    line-height: 1.9;
+    font-size: 17px;
+    margin: 0 0 30px 1px;
+}
+
+.about-content p span {
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   ABOUT ME MOBILE HEADING
+===================================================== */
+
+.about-content::before {
+    content: "";
+    display: none;
+}
+
+
+/* =====================================================
+   TECHNOLOGY SECTION
+===================================================== */
+
+.tech-section {
+    width: 100%;
+    margin-top: 160px;
+    padding-top: 50px;
+    border-top: 1px solid #666;
+}
+
+
+/* =====================================================
+   TECHNOLOGY TITLE
+===================================================== */
+
+.tech-title {
+    margin-bottom: 45px;
+}
+
+.tech-title h2 {
+    color: #ffffff;
+    margin: -45px 0 20px;
+    font-size: 35px;
+    padding: 15px 1%;
+}
+
+.tech-title h2 span {
+    margin: 0;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.01;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f8cff 0%,
+        #8b5cf6 50%,
+        #e45bc4 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =====================================================
+   TECHNOLOGY LIST
+===================================================== */
+
+.technology-list {
+    width: 100%;
+    border-top: 1px solid rgba(13, 13, 13, 0.15);
+}
+
+.technology-item {
+    display: grid;
+
+    grid-template-columns:
+        70px
+        70px
+        minmax(0, 1fr)
+        max-content;
+
+    align-items: center;
+    column-gap: 25px;
+
+    width: 100%;
+    padding: 22px 0;
+
+    border-bottom: 1px solid rgba(13, 13, 13, 0.15);
+
+    transition:
+        padding-left 0.3s ease,
+        background 0.3s ease;
+}
+
+.technology-item:hover {
+    padding-left: 15px;
+}
+
+
+/* =====================================================
+   TECHNOLOGY NUMBER
+===================================================== */
+
+.technology-number {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #999;
+}
+
+
+/* =====================================================
+   TECHNOLOGY ICON
+===================================================== */
+
+.technology-item img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+
+/* =====================================================
+   TECHNOLOGY NAME
+===================================================== */
+
+.technology-name {
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   TECHNOLOGY TYPE
+===================================================== */
+
+.technology-type {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #999;
+    white-space: nowrap;
+    text-align: right;
+}
+
+
+/* =====================================================
+   MY JOURNEY
+===================================================== */
+
+.journey {
+    width: 100%;
+    margin-top: 140px;
+    padding-top: 50px;
+    border-top: 1px solid #666;
+}
+
+
+/* =====================================================
+   JOURNEY HEADING
+===================================================== */
+
+.journey-heading {
+    margin-bottom: 65px;
+}
+
+.journey-heading > span {
+    display: inline-block;
+    margin-bottom: 25px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+.journey-heading h2 {
+    color: #ffffff;
+    margin: -45px 0 20px;
+    font-size: 35px;
+    padding: 15px 1%;
+}
+
+.journey-heading h2 span {
+    margin: 0;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.01;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f8cff 0%,
+        #8b5cf6 50%,
+        #e45bc4 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =====================================================
+   JOURNEY TIMELINE
+===================================================== */
+
+.journey-timeline {
+    width: 100%;
+    border-top: 1px solid rgba(13, 13, 13, 0.15);
+}
+
+.journey-item {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        150px
+        30px
+        minmax(0, 1fr);
+
+    gap: 25px;
+
+    padding: 40px 0;
+
+    border-bottom: 1px solid rgba(13, 13, 13, 0.15);
+
+    transition: padding-left 0.3s ease;
+
+    opacity: 0;
+
+    animation: journeyReveal 0.7s ease forwards;
+}
+
+.journey-item:hover {
+    padding-left: 15px;
+}
+
+
+/* =====================================================
+   JOURNEY YEAR
+===================================================== */
+
+.journey-year {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #eb071a;
+}
+
+
+/* =====================================================
+   JOURNEY LINE
+===================================================== */
+
+.journey-line {
+    position: relative;
+
+    width: 1px;
+    height: 100%;
+    min-height: 60px;
+
+    background: rgba(13, 13, 13, 0.2);
+}
+
+
+/* Green Dot */
+
+.journey-line::before {
+    content: "";
+
+    position: absolute;
+
+    top: 4px;
+    left: 50%;
+
+    width: 9px;
+    height: 9px;
+
+    background: #b8ff4a;
+
+    border-radius: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* =====================================================
+   JOURNEY CONTENT
+===================================================== */
+
+.journey-content h3 {
+    margin-bottom: 10px;
+
+    font-size: 25px;
+    line-height: 1;
+
+    font-weight: 500;
+
+    text-transform: uppercase;
+}
+
+.journey-content p {
+    max-width: 550px;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    color: #777;
+}
+
+
+/* =====================================================
+   JOURNEY ANIMATION
+===================================================== */
+
+.journey-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.journey-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.journey-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.journey-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+@keyframes journeyReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   BOTTOM STATEMENT
+===================================================== */
+
+.about-statement {
+    width: 100%;
+
+    margin-top: 130px;
+    padding-top: 70px;
+
+    border-top: 1px solid #666;
+}
+
+.about-statement p {
+    color: #ffffff;
+
+    margin: -45px 0 20px;
+
+    font-size: 45px;
+    font-weight: 700;
+
+    padding: 5px 1% 1px;
+}
+
+.about-statement p span {
+    margin: 0;
+
+    font-size: 55px;
+    font-weight: 700;
+
+    line-height: 1.01;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f8cff 0%,
+        #8b5cf6 50%,
+        #e45bc4 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* =========================================
+   ABOUT PAGE - TABLET
+   769px TO 991px
+========================================= */
+
+@media (min-width: 769px) and (max-width: 991px) {
+
+    /* =================================
+       ABOUT MAIN
+    ================================= */
+
+    .about {
+        width: 100%;
+        padding: 100px 6% 60px;
+
+        overflow-x: hidden;
+
+        /* Sequence control */
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    /* =================================
+       ABOUT CONTAINER
+       Its children will behave directly
+       inside .about
+    ================================= */
+
+    .about-container {
+        display: contents;
+    }
+
+
+    /* =================================
+       IMAGE
+       IMAGE FIRST + CENTER
+    ================================= */
+
+    .about-image {
+        order: 1;
+
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 0 0 25px 0;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 480px;
+
+        height: auto;
+
+        display: block;
+
+        object-fit: contain;
+
+        transform: none;
+
+        margin: 0 auto;
+
+        border: none;
+        box-shadow: none;
+    }
+
+
+    /* =================================
+       ABOUT ME
+       IMAGE CHYA KHAVAL
+    ================================= */
+
+    .title {
+        order: 2;
+
+        width: 100%;
+
+        text-align: left;
+
+        margin: 0 0 12px 0;
+    }
+
+    .title h1 {
+        font-size: 32px;
+
+        margin: 0 0 8px 0;
+
+        line-height: 1.2;
+    }
+
+    .title p {
+        font-size: 22px;
+
+        margin: 0;
+
+        line-height: 1.4;
+
+        color: #cfcfcf;
+    }
+
+
+    /* =================================
+       ABOUT CONTENT
+    ================================= */
+
+    .about-content {
+        order: 3;
+
+        width: 100%;
+
+        padding: 0;
+
+        margin: 0;
+
+        border-radius: 0;
+
+        text-align: left;
+    }
+
+
+    /* A FEW WORDS ABOUT ME */
+
+    .about-content h2 {
+        margin: 0 0 18px 0;
+
+        padding: 0;
+
+        font-size: 30px;
+
+        line-height: 1.3;
+    }
+
+    .about-content h2 span {
+        font-size: 30px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* =================================
+       PARAGRAPH
+    ================================= */
+
+    .about-content > p {
+        margin: 0;
+
+        font-size: 16px;
+
+        line-height: 1.8;
+
+        max-width: 800px;
+    }
+
+
+    /* =================================
+       TECHNOLOGY
+    ================================= */
+
+    .tech-section {
+        order: 4;
+
+        width: 100%;
+
+        margin-top: 100px;
+
+        padding-top: 40px;
+    }
+
+    .tech-title {
+        margin-bottom: 35px;
+    }
+
+    .tech-title h2 {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 30px;
+
+        line-height: 1.3;
+    }
+
+    .tech-title h2 span {
+        font-size: 30px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* TECHNOLOGY LIST */
+
+    .technology-item {
+        display: grid;
+
+        grid-template-columns: 50px 55px 1fr max-content;
+
+        align-items: center;
+
+        gap: 15px;
+
+        width: 100%;
+
+        padding: 20px 0;
+    }
+
+    .technology-number {
+        font-size: 11px;
+    }
+
+    .technology-item img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .technology-name {
+        font-size: 15px;
+    }
+
+    .technology-type {
+        font-size: 9px;
+
+        letter-spacing: 1.5px;
+
+        white-space: nowrap;
+    }
+
+
+    /* =================================
+       JOURNEY
+    ================================= */
+
+    .journey {
+        order: 5;
+
+        width: 100%;
+
+        margin-top: 100px;
+
+        padding-top: 40px;
+    }
+
+    .journey-heading {
+        margin-bottom: 45px;
+    }
+
+    .journey-heading h2 {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 30px;
+
+        line-height: 1.3;
+    }
+
+    .journey-heading h2 span {
+        font-size: 30px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* JOURNEY ITEMS */
+
+    .journey-item {
+        display: grid;
+
+        grid-template-columns: 110px 25px 1fr;
+
+        gap: 20px;
+
+        padding: 30px 0;
+    }
+
+    .journey-year {
+        font-size: 21px;
+    }
+
+    .journey-line {
+        min-height: 70px;
+    }
+
+    .journey-content h3 {
+        font-size: 21px;
+
+        line-height: 1.2;
+
+        margin-bottom: 10px;
+    }
+
+    .journey-content p {
+        font-size: 15px;
+
+        line-height: 1.7;
+
+        max-width: 650px;
+    }
+
+
+    /* =================================
+       BOTTOM STATEMENT
+    ================================= */
+
+    .about-statement {
+        order: 6;
+
+        width: 100%;
+
+        margin-top: 100px;
+
+        padding-top: 50px;
+    }
+
+    .about-statement p {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 38px;
+
+        line-height: 1.25;
+    }
+
+    .about-statement p span {
+        font-size: 45px;
+
+        letter-spacing: -1px;
+    }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 90px 5% 50px;
+        overflow-x: hidden;
+    }
+
+
+    /* =================================
+       HIDE OLD ABOUT TITLE
+    ================================= */
+
+    .about > .title {
+        display: none;
+    }
+
+
+    /* =================================
+       ABOUT CONTAINER
+    ================================= */
+
+    .about-container {
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 0;
+
+        width: 100%;
+
+        margin: 0;
+    }
+
+
+    /* =================================
+       IMAGE
+    ================================= */
+
+    .about-image {
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        margin: 0 0 22px;
+    }
+
+    .about-image img {
+        width: 100% !important;
+
+        max-width: 360px !important;
+
+        height: auto !important;
+
+        display: block;
+
+        margin: 0 auto;
+
+        object-fit: contain;
+
+        transform: none !important;
+
+        border: none;
+
+        box-shadow: none;
+    }
+
+
+    /* =================================
+       ABOUT CONTENT
+    ================================= */
+
+    .about-content {
+        width: 100%;
+
+        padding: 0 !important;
+
+        margin: 0 !important;
+
+        border-radius: 0;
+    }
+
+
+    /* =================================
+       ABOUT ME
+       Image च्या खाली
+    ================================= */
+
+    .about-content::before {
+        content: "About Me";
+
+        display: block;
+
+        margin: 0 0 12px;
+
+        color: #cfcfcf;
+
+        font-size: 22px;
+
+        font-weight: 500;
+
+        line-height: 1.4;
+    }
+
+
+    /* =================================
+       A FEW WORDS ABOUT ME
+    ================================= */
+
+    .about-content h2 {
+        margin: 0 0 12px;
+
+        padding: 0;
+
+        font-size: 25px;
+
+        line-height: 1.3;
+    }
+
+    .about-content h2 span {
+        font-size: 25px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* =================================
+       PARAGRAPH
+    ================================= */
+
+    .about-content p {
+        margin: 0 0 25px;
+
+        font-size: 14px;
+
+        line-height: 1.75;
+    }
+
+
+    /* =================================
+       TECHNOLOGY
+    ================================= */
+
+    .tech-section {
+        width: 100%;
+
+        margin-top: 70px;
+
+        padding-top: 35px;
+
+        border-top: 1px solid #666;
+    }
+
+    .tech-title {
+        margin-bottom: 30px;
+    }
+
+    .tech-title h2 {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 25px;
+
+        line-height: 1.3;
+    }
+
+    .tech-title h2 span {
+        font-size: 25px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* =================================
+       TECHNOLOGY LIST
+    ================================= */
+
+    .technology-list {
+        width: 100%;
+
+        overflow: hidden;
+    }
+
+    .technology-item {
+        display: grid;
+
+        grid-template-columns:
+            35px
+            45px
+            minmax(0, 1fr)
+            max-content;
+
+        align-items: center;
+
+        column-gap: 10px;
+
+        width: 100%;
+
+        padding: 18px 0;
+
+        box-sizing: border-box;
+    }
+
+    .technology-number {
+        grid-column: 1;
+        grid-row: 1;
+
+        font-size: 10px;
+    }
+
+    .technology-item img {
+        grid-column: 2;
+        grid-row: 1;
+
+        width: 34px;
+        height: 34px;
+    }
+
+    .technology-name {
+        grid-column: 3;
+        grid-row: 1;
+
+        font-size: 14px;
+
+        white-space: nowrap;
+
+        min-width: 0;
+    }
+
+    .technology-type {
+        grid-column: 4;
+        grid-row: 1;
+
+        display: block;
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+        white-space: nowrap;
+
+        text-align: right;
+    }
+
+    .technology-item:hover {
+        padding-left: 0;
+    }
+
+
+    /* =================================
+       JOURNEY
+    ================================= */
+
+    .journey {
+        width: 100%;
+
+        margin-top: 75px;
+
+        padding-top: 35px;
+
+        border-top: 1px solid #666;
+    }
+
+    .journey-heading {
+        margin-bottom: 35px;
+    }
+
+    .journey-heading h2 {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 25px;
+
+        line-height: 1.3;
+    }
+
+    .journey-heading h2 span {
+        font-size: 25px;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* =================================
+       JOURNEY TIMELINE
+    ================================= */
+
+    .journey-item {
+        display: grid;
+
+        grid-template-columns:
+            70px
+            20px
+            minmax(0, 1fr);
+
+        gap: 12px;
+
+        padding: 25px 0;
+    }
+
+    .journey-item:hover {
+        padding-left: 0;
+    }
+
+    .journey-year {
+        font-size: 18px;
+    }
+
+    .journey-line {
+        min-height: 70px;
+    }
+
+    .journey-content h3 {
+        font-size: 19px;
+
+        line-height: 1.2;
+
+        margin-bottom: 8px;
+    }
+
+    .journey-content p {
+        font-size: 14px;
+
+        line-height: 1.6;
+
+        max-width: 100%;
+    }
+
+
+    /* =================================
+       BOTTOM STATEMENT
+    ================================= */
+
+    .about-statement {
+        width: 100%;
+
+        margin-top: 75px;
+
+        padding-top: 40px;
+
+        border-top: 1px solid #666;
+    }
+
+    .about-statement p {
+        margin: 0;
+
+        padding: 0;
+
+        font-size: 28px;
+
+        line-height: 1.25;
+    }
+
+    .about-statement p span {
+        font-size: 34px;
+
+        letter-spacing: -1px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .about {
+        padding: 85px 5% 45px;
+    }
+
+
+    /* =================================
+       IMAGE
+    ================================= */
+
+    .about-image {
+        margin-bottom: 20px;
+    }
+
+    .about-image img {
+        width: 100% !important;
+
+        max-width: 340px !important;
+    }
+
+
+    /* =================================
+       ABOUT ME
+    ================================= */
+
+    .about-content::before {
+        font-size: 20px;
+
+        margin-bottom: 10px;
+    }
+
+
+    /* =================================
+       ABOUT CONTENT
+    ================================= */
+
+    .about-content h2 {
+        font-size: 23px;
+
+        line-height: 1.3;
+    }
+
+    .about-content h2 span {
+        font-size: 23px;
+
+        letter-spacing: -1px;
+    }
+
+    .about-content p {
+        font-size: 13px;
+
+        line-height: 1.7;
+    }
+
+
+    /* =================================
+       TECHNOLOGY
+    ================================= */
+
+    .tech-section {
+        margin-top: 60px;
+
+        padding-top: 30px;
+    }
+
+    .tech-title {
+        margin-bottom: 25px;
+    }
+
+    .tech-title h2 {
+        font-size: 22px;
+    }
+
+    .tech-title h2 span {
+        font-size: 22px;
+    }
+
+
+    /* =================================
+       TECHNOLOGY ITEM
+       NAME + TYPE SAME ROW
+    ================================= */
+
+    .technology-item {
+        grid-template-columns:
+            30px
+            38px
+            minmax(0, 1fr)
+            max-content;
+
+        column-gap: 8px;
+
+        padding: 16px 0;
+    }
+
+    .technology-number {
+        font-size: 9px;
+    }
+
+    .technology-item img {
+        width: 32px;
+
+        height: 32px;
+    }
+
+    .technology-name {
+        font-size: 13px;
+
+        white-space: nowrap;
+    }
+
+    .technology-type {
+        display: block;
+
+        font-size: 7px;
+
+        letter-spacing: 0.8px;
+
+        white-space: nowrap;
+
+        text-align: right;
+    }
+
+
+    /* =================================
+       JOURNEY
+    ================================= */
+
+    .journey {
+        margin-top: 60px;
+
+        padding-top: 30px;
+    }
+
+    .journey-heading {
+        margin-bottom: 30px;
+    }
+
+    .journey-heading h2 {
+        font-size: 22px;
+    }
+
+    .journey-heading h2 span {
+        font-size: 22px;
+    }
+
+
+    /* =================================
+       JOURNEY TIMELINE
+    ================================= */
+
+    .journey-item {
+        grid-template-columns:
+            55px
+            15px
+            minmax(0, 1fr);
+
+        gap: 10px;
+
+        padding: 22px 0;
+    }
+
+    .journey-year {
+        font-size: 16px;
+    }
+
+    .journey-content h3 {
+        font-size: 17px;
+    }
+
+    .journey-content p {
+        font-size: 13px;
+
+        line-height: 1.6;
+    }
+
+
+    /* =================================
+       STATEMENT
+    ================================= */
+
+    .about-statement {
+        margin-top: 60px;
+
+        padding-top: 30px;
+    }
+
+    .about-statement p {
+        font-size: 24px;
+    }
+
+    .about-statement p span {
+        font-size: 29px;
+    }
+
+}
+
+/* =========================================
+   ABOUT IMAGE - CENTER ONLY
+========================================= */
+
+@media (max-width: 991px) {
+
+    .about-image {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        margin: 0 auto 25px !important;
+        padding: 0 !important;
+    }
+
+    .about-image img {
+        display: block !important;
+        width: 100% !important;
+        max-width: 480px !important;
+        height: auto !important;
+        margin: 0 !important;
+        position: relative !important;
+        left: 40px !important;
+        transform: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-image {
+        width: 100% !important;
+        justify-content: center !important;
+        margin: 0 auto 22px !important;
+    }
+
+    .about-image img {
+        width: 100% !important;
+        max-width: 360px !important;
+        margin: 0 !important;
+        left: 40px !important;
+        transform: none !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-image img {
+        max-width: 340px !important;
+        left: 40px !important;
+    }
+}

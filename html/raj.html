@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Studio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="Pictures/fd.jpeg">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+z-index:1000;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#ff2d75;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#ff2d75;
+}
+
+.hero{
+height:120vh;
+min-height:100vh;
+width:100%;
+position:relative;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-slider{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+.hero-slider img{
+position:absolute;
+top:0;
+left:0;
+width:100vw;
+height:100vh;
+object-fit:cover;
+object-position:center;
+opacity:0;
+animation:slideShow 16s infinite;
+}
+.hero-slider img:nth-child(1){
+animation-delay:0s;
+}
+
+.hero-slider img:nth-child(2){
+animation-delay:4s;
+}
+
+.hero-slider img:nth-child(3){
+animation-delay:8s;
+}
+
+.hero-slider img:nth-child(4){
+animation-delay:12s;
+}
+
+@keyframes slideShow{
+0%{
+opacity:0;
+transform:scale(1);
+}
+10%{
+opacity:1;
+}
+25%{
+opacity:1;
+}
+35%{
+opacity:0;
+transform:scale(1.05);
+}
+100%{
+opacity:0;
+}
+}
+
+.hero::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+z-index:-1;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:50px;
+color:white;
+margin-bottom:10px;
+}
+
+.hero-content h2{
+color:#ff2d75;
+letter-spacing:5px;
+margin-bottom:15px;
+}
+
+.hero-content h1{
+font-size:75px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:35px;
+color:#ddd;
+}
+
+.instagram-box{
+margin-top:30px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+width:220px;
+margin-left:auto;
+margin-right:auto;
+background:;
+backdrop-filter:blur(12px);
+padding:15px;
+border-radius:22px;
+text-align:center;
+border:1px solid rgba(255,255,255,0.15);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+animation:floatBox 3s ease-in-out infinite;
+}
+
+.insta-profile{
+width:75px;
+height:75px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid #ff2d75;
+margin-bottom:10px;
+}
+
+.instagram-box h3{
+font-size:18px;
+margin-bottom:5px;
+color:#fff;
+}
+
+.instagram-box p{
+font-size:12px;
+color:#ccc;
+margin-bottom:12px;
+}
+
+.instagram-box a{
+display:inline-block;
+padding:8px 16px;
+background:#ff2d75;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-size:13px;
+transition:0.3s;
+}
+
+.instagram-box a:hover{
+transform:scale(1.08);
+}
+
+@keyframes floatBox{
+0%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0);}
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff2d75;
+color:white;
+text-decoration:none;
+border-radius:50px;
+margin:10px;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid white;
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:50px;
+margin-bottom:60px;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:50%;
+border-radius:30px;
+}
+
+.about-text h2{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.about-text p{
+line-height:2;
+color:#ccc;
+}
+
+.services{
+background:#111;
+}
+
+.service-boxes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:#000;
+padding:40px;
+text-align:center;
+border-radius:30px;
+transition:0.4s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+border-color:#ff2d75;
+}
+
+.service-card i{
+font-size:55px;
+color:#ff2d75;
+margin-bottom:20px;
+}
+
+.service-card h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.gallery-slider{
+display:flex;
+flex-direction:column;
+gap:60px;
+padding:60px 0;
+align-items:center;
+}
+
+.gallery-slider img{
+width:350px;
+height:450px;
+object-fit:cover;
+border-radius:30px;
+transition:0.5s;
+transform:scale(0.82);
+opacity:0.45;
+}
+
+.gallery-slider img.active{
+transform:scale(1.12);
+opacity:1;
+box-shadow:0 15px 40px rgba(255,45,117,0.5);
+}
+
+.gallery{
+text-align:center;
+}
+
+.gallery-title{
+font-size:42px;
+color:#ff2d75;
+text-align:center;
+margin:40px 0;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.insta-follow-section{
+text-align:center;
+margin-top:80px;
+padding:20px 15px;
+background:linear-gradient(45deg,#ff7b00,#ff9500,#ffb700);
+border-radius:35px;
+box-shadow:0 15px 40px rgba(255,140,0,0.35);
+}
+
+.insta-follow-section h2{
+font-size:38px;
+margin-bottom:25px;
+color:white;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.insta-follow-btn{
+display:inline-flex;
+align-items:center;
+gap:12px;
+padding:16px 35px;
+background:linear-gradient(90deg,
+#feda75,
+#fa7e1e,
+#d62976,
+#962fbf,
+#4f5bd5
+);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+transition:0.4s;
+}
+
+.insta-follow-btn i{
+font-size:24px;
+}
+
+.insta-follow-btn:hover{
+transform:scale(1.08);
+background:#000;
+color:white;
+}
+
+/* PORTFOLIO BUTTONS */
+
+.gallery-filter{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:18px;
+margin-bottom:50px;
+}
+
+.gallery-filter button{
+padding:14px 28px;
+border:none;
+border-radius:40px;
+background:#222;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.4s;
+border:1px solid rgba(255,255,255,0.2);
+}
+
+.gallery-filter button:hover{
+background:linear-gradient(45deg,#8e2de2,#ff2d75,#fcb045);
+transform:scale(1.05);
+}
+
+
+.package-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+
+.package-card{
+background:#111;
+padding:40px;
+border-radius:30px;
+text-align:center;
+transition:0.4s;
+}
+
+.package-card:hover{
+transform:translateY(-10px);
+}
+
+.package-card h1{
+color:#ff2d75;
+margin:20px 0;
+}
+
+.package-card p{
+margin:12px 0;
+}
+
+.package-card button{
+margin-top:20px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff2d75;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+
+.reviews{
+background:#0d0d0d;
+padding:100px 8%;
+text-align:center;
+}
+
+.review-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:50px;
+}
+
+.review-card{
+background:#111;
+padding:35px 25px;
+border-radius:30px;
+transition:0.4s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.review-card:hover{
+transform:translateY(-10px);
+border-color:#ff2d75;
+}
+
+.review-card img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:20px;
+border:3px solid #ff2d75;
+}
+
+.review-card h3{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.stars{
+color:gold;
+font-size:22px;
+margin-bottom:15px;
+}
+
+.review-card p{
+color:#ccc;
+line-height:1.8;
+}
+.contact{
+background:#111;
+}
+
+.contact form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact input,
+.contact textarea{
+padding:18px;
+background:#000;
+border:none;
+border-radius:15px;
+color:white;
+}
+
+.contact button{
+padding:18px;
+background:#ff2d75;
+border:none;
+border-radius:15px;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:40px;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+footer h2{
+color:#ff2d75;
+margin-bottom:10px;
+}
+
+.footer-social{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.footer-social a{
+color:white;
+font-size:26px;
+transition:0.4s;
+}
+
+.footer-social a:hover{
+color:#ff2d75;
+transform:scale(1.2);
+}
+
+footer a{
+color:#ff2d75;
+text-decoration:none;
+}
+
+footer a:hover{
+color:white;
+}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:32px;
+text-decoration:none;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+@media(max-width:768px){
+
+.gallery-slider img{
+width:90%;
+height:400px;
+}
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content h1{
+font-size:45px;
+}
+
+.section-title,
+.about-text h2{
+font-size:38px;
+}
+
+}
+
+
+
+
+.reveal{
+opacity:0;
+transform:translateY(80px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+
+.services,
+.contact,
+.packages{
+background:linear-gradient(to bottom,#111,#000);
+}
+
+.call-btn{
+position:fixed;
+bottom:95px;
+right:20px;
+width:65px;
+height:65px;
+background:#ff2d75;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+z-index:999;
+transition:0.4s;
+}
+
+.call-btn:hover{
+transform:scale(1.1);
+background:#ff0080;
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<h1 class="logo">Raj_d_films Studio</h1>
+
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#packages">Packages</a></li>
+
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-slider">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2070&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=2070&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=2070&auto=format&fit=crop">
+
+</div>
+<div class="hero-content">
+ <h1>Welcome To My</h1>   
+<h2>Professional Photography</h2>
+<h1 class="typing-text"></h1>
+<p>Wedding • Pre Wedding • Events</p>
+
+<a href="#contact" class="btn">Book Now</a>
+<a href="#gallery" class="btn btn-outline">View Gallery</a>
+</div>
+<div class="instagram-box">
+
+<img src="Pictures/fd.jpeg" class="insta-profile">
+
+<h3>@raj_d_films</h3>
+
+<p>Wedding Photographer</p>
+
+<a href="https://www.instagram.com/raj_d_films?igsh=enlmcnpvZmdjMWk5" target="_blank">
+Visit Instagram
+</a>
+
+</div>
+
+</section>
+
+<section class="about reveal">
+<div>
+<img src="Pictures/fd.jpeg">
+</div>
+
+<div class="about-text">
+<h2>About Us</h2>
+<p>
+We create cinematic wedding memories and premium photography.
+Our mission is to make your moments unforgettable.
+</p>
+</div>
+</section>
+
+<section class="services reveal" id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="service-boxes">
+<div class="service-card">
+<i class="fa-solid fa-camera"></i>
+<h3>Wedding Shoot</h3>
+<p>Luxury wedding photography and cinematic videos.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-heart"></i>
+<h3>Pre Wedding</h3>
+<p>Creative outdoor pre wedding shoots.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-image"></i>
+<h3>Event Shoot</h3>
+<p>Birthday and engagement photography.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-baby"></i>
+<h3>Baby Shoot</h3>
+<p>Creative and cute baby photoshoot memories.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-camera-retro"></i>
+<h3>Model Shoot</h3>
+<p>Professional indoor and outdoor model photography.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-ring"></i>
+<h3>Engagement Shoot</h3>
+<p>Capture your engagement moments beautifully.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-cake-candles"></i>
+<h3>Birthday Shoot</h3>
+<p>Special birthday photography and cinematic videos.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-child-reaching"></i>
+<h3>Maternity Shoot</h3>
+<p>Elegant maternity and baby shower photography.</p>
+</div>
+
+<div class="service-card">
+<i class="fa-solid fa-video"></i>
+<h3>Cinematic Reel</h3>
+<p>Instagram cinematic reels and short videos.</p>
+</div>
+</div>
+
+</section>
+
+
+<!-- GALLERY SECTION -->
+<section class="gallery reveal" id="gallery">
+
+<h2 class="section-title">Gallery</h2>
+
+<!-- FILTER BUTTONS -->
+<div class="gallery-filter">
+
+<button onclick="filterGallery('all')">
+All Works
+</button>
+
+<button onclick="filterGallery('wedding')">
+Wedding Photography
+</button>
+
+<button onclick="filterGallery('prewedding')">
+Pre Wedding Shoots
+</button>
+
+<button onclick="filterGallery('babyshoot')">
+Baby Photoshoot
+</button>
+
+<button onclick="filterGallery('fashionportrait')">
+Fashion Portrait
+</button>
+
+<button onclick="filterGallery('maternityshoot')">
+Maternity Shoot
+</button>
+
+</div>
+
+
+<!-- WEDDING -->
+<div class="gallery-category wedding">
+
+<h3 class="gallery-title">Wedding</h3>
+
+<div class="gallery-slider">
+<img src="Pictures/16.jpeg.webp">
+<img src="Pictures/22.webp">
+<img src="Pictures/15.webp">
+<img src="Pictures/14.jpeg.webp">
+<img src="Pictures/8.webp">
+<img src="Pictures/6.webp">
+<img src="Pictures/4.jpeg">
+<img src="Pictures/2.jpeg">
+<img src="Pictures/3.jpeg">
+<img src="Pictures/49.webp">
+<img src="Pictures/26.jpeg.webp">
+<img src="Pictures/50.webp">
+
+
+</div>
+</div>
+
+
+<!-- PRE WEDDING -->
+<div class="gallery-category prewedding">
+
+<h3 class="gallery-title">Pre Wedding</h3>
+
+<div class="gallery-slider">
+
+<img src="Pictures/1.jpeg">
+<img src="Pictures/13.jpeg">
+<img src="Pictures/5.jpeg">
+<img src="Pictures/19.jpeg">
+<img src="Pictures/24.jpeg">
+<img src="Pictures/18.jpeg">
+<img src="Pictures/12.jpeg">
+<img src="Pictures/20.jpeg">
+<img src="Pictures/17.jpeg">
+<img src="Pictures/11.jpeg.webp">
+<img src="Pictures/10.webp">
+
+
+</div>
+</div>
+
+
+<!-- BABY PHOTOSHOOT-->
+<div class="gallery-category babyshoot">
+
+<h3 class="gallery-title">Baby Shoot</h3>
+
+<div class="gallery-slider">
+
+<img src="Pictures/38.jpeg">
+<img src="Pictures/34.jpeg">
+<img src="Pictures/40.jpeg">
+<img src="Pictures/32.jpeg">
+<img src="Pictures/33.jpeg">
+<img src="Pictures/35.jpeg">
+<img src="Pictures/36.jpeg">
+<img src="Pictures/31.jpeg">
+
+
+
+</div>
+</div>
+
+
+<!-- FASHION PORTRAIT -->
+<div class="gallery-category fashionportrait">
+
+<h3 class="gallery-title">Fashion Portrait</h3>
+
+<div class="gallery-slider">
+
+<img src="Pictures/45.jpeg">
+<img src="Pictures/44.jpeg">
+<img src="Pictures/43.jpeg">
+<img src="Pictures/48.jpeg">
+<img src="Pictures/39.jpeg">
+<img src="Pictures/47.jpeg">
+
+</div>
+</div>
+
+<!-- MATERNITY SHOOT -->
+<div class="gallery-category maternityshoot">
+
+<h3 class="gallery-title">Maternity Shoot</h3>
+
+<div class="gallery-slider">
+
+<img src="Pictures/23.jpeg">
+<img src="Pictures/25.jpeg">
+<img src="Pictures/29.jpeg">
+<img src="Pictures/30.jpeg">
+  
+</div>
+</div>
+
+<div class="insta-follow-section">
+
+<h2>Follow Us On Instagram</h2>
+
+<a href="https://www.instagram.com/raj_d_films?igsh=enlmcnpvZmdjMWk5" 
+target="_blank" class="insta-follow-btn">
+
+<i class="fa-brands fa-instagram"></i>
+Follow @raj_d_films
+
+</a>
+
+</div>
+</section>
+
+<section class="packages reveal" id="packages">
+<h2 class="section-title">Basics Packages</h2>
+
+<div class="package-container">
+
+<div class="package-card">
+<h3>Basic</h3>
+<h1>₹15,000</h1>
+<p>1 Day Shoot</p>
+<p>100 Photos</p>
+
+<button onclick="selectPackage('Basic Package - ₹15,000')">
+Select
+</button>
+
+</div>
+
+<div class="package-card">
+<h3>Premium</h3>
+<h1>₹35,000</h1>
+<p>Cinematic Video</p>
+<p>Album Included</p>
+
+<button onclick="selectPackage('Premium Package - ₹35,000')">
+Select
+</button>
+
+</div>
+
+<div class="package-card">
+<h3>Luxury</h3>
+<h1>₹60,000</h1>
+<p>Drone Shoot</p>
+<p>4K Video</p>
+
+<button onclick="selectPackage('Luxury Package - ₹60,000')">
+Select
+</button>
+
+</div>
+
+</div>
+
+<section class="packages">
+<h2 class="section-title">Wedding Packages</h2>
+
+<div class="package-container">
+
+<!-- SILVER -->
+<div class="package-card">
+<h3>Silver Package</h3>
+<h1>₹39,999</h1>
+
+<p>Candid Photography</p>
+<p>Traditional Photography</p>
+<p>Traditional Videography</p>
+<p>30 Page Professional Album</p>
+<p>30 Page Mini Book</p>
+<p>64GB Pendrive - 1</p>
+<p>Calendar</p>
+
+<button onclick="selectPackage('Silver Package - ₹39,999')">
+Select
+</button>
+</div>
+
+<!-- GOLD -->
+<div class="package-card">
+<h3>Golden Package</h3>
+<h1>₹49,999</h1>
+
+<p>Candid Photography</p>
+<p>Traditional Photography</p>
+<p>Traditional Videography</p>
+<p>Drone Shoot</p>
+<p>40 Page Professional Album</p>
+<p>40 Page Mini Book</p>
+<p>64GB Pendrive - 2</p>
+<p>Couple Photo Calendar</p>
+<p>12x18 Photo Frame - 2</p>
+<p>Pendrive Box</p>
+
+<button onclick="selectPackage('Golden Package - ₹49,999')">
+Select
+</button>
+</div>
+
+<!-- DIAMOND -->
+<div class="package-card">
+<h3>Diamond Package</h3>
+<h1>₹69,999</h1>
+
+<p>Candid Photography</p>
+<p>Traditional Photography</p>
+<p>Traditional Videography</p>
+<p>Cinematography</p>
+<p>Drone Shoot</p>
+<p>45 Page Professional Album</p>
+<p>45 Page Mini Book</p>
+<p>64GB Pendrive - 2</p>
+<p>Couple Photo Calendar</p>
+<p>12x18 Photo Frame - 3</p>
+<p>Pendrive Box</p>
+
+<button onclick="selectPackage('Diamond Package - ₹69,999')">
+Select
+</button>
+</div>
+
+<!-- VVIP -->
+<div class="package-card">
+<h3>VVIP Diamond</h3>
+<h1>₹99,999</h1>
+
+<p>Candid Photography</p>
+<p>Traditional Photography</p>
+<p>Traditional Videography</p>
+<p>Professional Cinematography</p>
+<p>Wall - 1</p>
+<p>Live Camera - 1</p>
+<p>Mixer - 1</p>
+<p>Live Drone</p>
+<p>50 Page Professional Album</p>
+<p>64GB Pendrive - 3</p>
+<p>Mini Book</p>
+<p>Calendar</p>
+<p>12x18 Couple Photo Frame - 2</p>
+<p>20x30 Family Photo Frame - 1</p>
+
+<button onclick="selectPackage('VVIP Diamond Package - ₹99,999')">
+Select
+</button>
+</div>
+
+</div>
+</section>
+
+</section>
+
+<section class="reviews">
+
+<h2 class="section-title">Client Reviews</h2>
+
+<div class="review-container">
+
+<div class="review-card">
+<img src="Pictures/23.jpeg">
+
+<h3>Priya & Rahul</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Amazing wedding photography and cinematic video.
+Highly recommended!
+</p>
+</div>
+
+<div class="review-card">
+<img src="Pictures/17.jpeg">
+
+<h3>Amit Sharma</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Professional team and beautiful editing quality.
+Loved the photos.
+</p>
+</div>
+
+<div class="review-card">
+<img src="Pictures/2.jpeg">
+
+<h3>Sneha Patil</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Best pre wedding shoot experience.
+Very creative poses and reels.
+</p>
+</div>
+
+</div>
+
+</section>
+<section class="contact reveal" id="contact">
+<h2 class="section-title">Book Your Shoot</h2>
+
+<form onsubmit="sendToWhatsapp(); return false;">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="text" id="phone" placeholder="Phone Number" required>
+
+<textarea id="message" rows="5" placeholder="Tell Me About Your Event"></textarea>
+
+<button type="submit">Send Request</button>
+
+</form>
+</section>
+
+
+<footer>
+<h2>Raj_d_films Studio</h2>
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+
+<a href="mailto:dholeraj51@gmail.com">
+dholeraj51@gmail.com
+</a>
+</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+<div class="footer-social">
+
+<a href="https://www.instagram.com/raj_d_films?igsh=enlmcnpvZmdjMWk5"><i class="fa-brands fa-instagram"></i></a>
+
+<a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+<a href="https://youtube.com/@raj_d_films?si=qXdOeYg3UqImWAgo"><i class="fa-brands fa-youtube"></i></a>
+
+</div>
+</footer>
+
+<a href="https://wa.me/919284684898" class="whatsapp">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<a href="tel:9284684898" class="call-btn">
+<i class="fa-solid fa-phone"></i>
+</a>
+<script>
+
+let selectedPackage = "";
+
+function selectPackage(packageName){
+
+selectedPackage = packageName;
+
+alert(packageName + " Selected");
+
+}
+
+function sendToWhatsapp(){
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let phone = document.getElementById("phone").value;
+let message = document.getElementById("message").value;
+
+let whatsappMessage =
+`New Booking Request %0A
+-------------------%0A
+Selected Package: ${selectedPackage}%0A
+Name: ${name}%0A
+Email: ${email}%0A
+Phone: ${phone}%0A
+Message: ${message}`;
+
+let whatsappNumber = "919284684898";
+
+window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, '_blank');
+
+}
+
+
+
+function filterGallery(category){
+
+let items = document.querySelectorAll('.gallery-category');
+
+items.forEach(item => {
+
+if(category === 'all'){
+
+item.style.display = "block";
+
+}
+else{
+
+if(item.classList.contains(category)){
+
+item.style.display = "block";
+
+}
+else{
+
+item.style.display = "none";
+
+}
+
+}
+
+});
+
+}
+
+const sliders = document.querySelectorAll('.gallery-slider');
+
+sliders.forEach(slider => {
+
+const images = slider.querySelectorAll('img');
+
+function updateGallery(){
+
+images.forEach(img => {
+
+const rect = img.getBoundingClientRect();
+
+const center = window.innerHeight / 2;
+
+if(
+rect.top < center &&
+rect.bottom > center
+){
+
+img.classList.add('active');
+
+}else{
+
+img.classList.remove('active');
+
+}
+
+});
+
+}
+
+slider.addEventListener('scroll', updateGallery);
+
+window.addEventListener('load', updateGallery);
+
+window.addEventListener('scroll', updateGallery);
+
+});
+
+
+
+
+function revealSections(){
+
+const reveals = document.querySelectorAll('.reveal');
+
+reveals.forEach(reveal => {
+
+const windowHeight = window.innerHeight;
+
+const revealTop = reveal.getBoundingClientRect().top;
+
+if(revealTop < windowHeight - 100){
+
+reveal.classList.add('active');
+
+}
+
+});
+
+}
+
+window.addEventListener('scroll', revealSections);
+
+const text = "Capture Every Beautiful Moment";
+
+let index = 0;
+
+function typeText(){
+
+if(index < text.length){
+
+document.querySelector(".typing-text").innerHTML += text.charAt(index);
+
+index++;
+
+setTimeout(typeText,100);
+
+}
+
+}
+
+typeText();
+</script>
+
+</body>
+</html>

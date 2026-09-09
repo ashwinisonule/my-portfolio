@@ -1,0 +1,716 @@
+/* ================= CONTACT PAGE ================= */
+
+.contact {
+    padding: 120px 8% 80px;
+    background: #2b2858;
+
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    min-height: 100vh;
+
+    box-sizing: border-box;
+}
+
+
+/* ================= HEADING ================= */
+
+.title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.title h1 {
+    font-size: 35px;
+    color: #ffffff;
+
+    position: relative;
+    display: inline-block;
+
+    margin: 0;
+}
+
+.title h1 span {
+    margin: 0;
+
+    font-size: 35px;
+    font-weight: 700;
+
+    line-height: 1.01;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #4f8cff 0%,
+        #8b5cf6 50%,
+        #e45bc4 100%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.title p {
+    margin-top: 18px;
+
+    color: #cfcfcf;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    padding: 20px 8% 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* ================= CONTAINER ================= */
+
+.contact-container {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 35px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* ================= FORM ================= */
+
+.contact-form {
+    background: #ffffff;
+
+    padding: 20px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.08);
+
+    box-sizing: border-box;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* ================= INPUT BOX ================= */
+
+.input-box {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e8e8e8;
+
+    border-radius: 10px;
+
+    margin-bottom: 22px;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    transition: 0.3s ease;
+}
+
+.input-box:hover,
+.input-box:focus-within {
+    border-color: #22c55e;
+
+    box-shadow:
+        0 0 7px rgba(34, 197, 94, 0.75),
+        0 0 15px rgba(34, 197, 94, 0.35);
+}
+
+
+/* ================= INPUT ICON ================= */
+
+.input-box i {
+    color: #16a34a;
+
+    font-size: 15px;
+
+    flex-shrink: 0;
+}
+
+
+/* ================= INPUT + TEXTAREA ================= */
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+
+    min-width: 0;
+
+    border: none;
+
+    outline: none;
+
+    padding: 10px 0;
+
+    font-size: 13px;
+
+    resize: none;
+
+    background: transparent;
+
+    box-sizing: border-box;
+}
+
+
+/* ================= CONTACT BOX GLOW ================= */
+
+.contact-form,
+.contact-info {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* ================= CONTACT FORM HOVER ================= */
+
+.contact-form:hover {
+    transform: scale(1.02);
+
+    box-shadow:
+        0 0 7px rgba(255, 166, 0, 0.95),
+        0 0 18px rgba(255, 166, 0, 0.75),
+        0 0 32px rgba(255, 166, 0, 0.45);
+
+    outline: 1px solid #ffae00;
+}
+
+
+/* ================= SEND BUTTON ================= */
+
+.send-btn {
+    width: 100%;
+
+    padding: 10px;
+
+    background: #16a34a;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    box-sizing: border-box;
+}
+
+.send-btn:hover {
+    background: #12853d;
+
+    transform: translateY(-3px);
+}
+
+
+/* ================= CONTACT INFO ================= */
+
+.contact-info {
+    background: #ffffff;
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.08);
+
+    box-sizing: border-box;
+}
+
+
+/* ================= GET IN TOUCH ================= */
+
+.contact-info h2 {
+    color: #222222 !important;
+
+    font-size: 25px;
+
+    margin: 0 0 15px;
+}
+
+.contact-info p {
+    color: #666666 !important;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+
+    font-size: 15px;
+}
+
+
+/* ================= INFO ================= */
+
+.info div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 22px 0;
+
+    color: #222222 !important;
+
+    min-width: 0;
+}
+
+.info i {
+    width: 35px;
+    height: 35px;
+
+    background: #22c55e !important;
+
+    color: #ffffff !important;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 15px;
+
+    flex-shrink: 0;
+}
+
+.info span {
+    color: #222222 !important;
+
+    font-size: 13px;
+
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ================= SOCIAL ================= */
+
+.social-icons {
+    margin-top: 40px;
+}
+
+.social-icons a {
+    width: 50px;
+    height: 50px;
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #f6f6f6;
+
+    color: #222222;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    margin-right: 12px;
+
+    margin-bottom: 10px;
+
+    font-size: 25px;
+
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    background: #16a34a;
+
+    color: #ffffff;
+
+    transform: translateY(-5px);
+}
+
+
+/* ================= CONTACT INFO HOVER ================= */
+
+.contact-info:hover {
+    transform: scale(1.02);
+
+    box-shadow:
+        0 0 7px rgba(255, 166, 0, 0.95),
+        0 0 18px rgba(255, 166, 0, 0.75),
+        0 0 32px rgba(255, 166, 0, 0.45);
+
+    outline: 1px solid #ffae00;
+}
+
+
+/* ================================================= */
+/* TABLET */
+/* ================================================= */
+
+@media (max-width: 992px) {
+
+    .contact {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+
+    .contact-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+
+}
+
+
+/* ================================================= */
+/* MOBILE */
+/* ================================================= */
+
+@media (max-width: 768px) {
+
+    .contact {
+        padding: 95px 5% 50px;
+
+        overflow-x: hidden;
+    }
+
+
+    /* ================= HEADING ================= */
+
+    .title {
+        margin-bottom: 35px;
+    }
+
+
+    .title h1 {
+        font-size: 28px;
+
+        line-height: 1.2;
+    }
+
+
+    .title h1 span {
+        font-size: 28px;
+
+        letter-spacing: -1px;
+    }
+
+
+    .title p {
+        font-size: 14px;
+
+        line-height: 1.7;
+
+        padding: 12px 0 15px;
+
+        margin-top: 10px;
+    }
+
+
+    /* ================= CONTAINER ================= */
+
+    .contact-container {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+        width: 100%;
+    }
+
+
+    /* ================= FORM ================= */
+
+    .contact-form {
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+
+    /* ================= INPUT ================= */
+
+    .input-box {
+        gap: 12px;
+
+        margin-bottom: 18px;
+
+        padding: 0 14px;
+
+        border-radius: 9px;
+    }
+
+
+    .input-box i {
+        font-size: 14px;
+    }
+
+
+    .input-box input,
+    .input-box textarea {
+        font-size: 14px;
+
+        padding: 11px 0;
+    }
+
+
+    /* ================= BUTTON ================= */
+
+    .send-btn {
+        padding: 11px;
+
+        font-size: 15px;
+
+        border-radius: 12px;
+    }
+
+
+    /* ================= INFO ================= */
+
+    .contact-info {
+        padding: 25px 20px;
+
+        border-radius: 18px;
+    }
+
+
+    .contact-info h2 {
+        font-size: 24px;
+
+        margin-bottom: 12px;
+    }
+
+
+    .contact-info p {
+        font-size: 14px;
+
+        line-height: 1.7;
+
+        margin-bottom: 25px;
+    }
+
+
+    /* ================= INFO ROW ================= */
+
+    .info div {
+        gap: 12px;
+
+        margin: 18px 0;
+    }
+
+
+    .info i {
+        width: 34px;
+        height: 34px;
+
+        font-size: 14px;
+    }
+
+
+    .info span {
+        font-size: 13px;
+
+        line-height: 1.4;
+    }
+
+
+    /* ================= SOCIAL ================= */
+
+    .social-icons {
+        margin-top: 30px;
+
+        text-align: left;
+    }
+
+
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+
+        margin-right: 8px;
+
+        font-size: 21px;
+    }
+
+
+    /* =================
+       REMOVE SCALE ON MOBILE
+    ================= */
+
+    /* ================= MOBILE TOUCH GLOW ================= */
+
+.contact-form:active,
+.contact-info:active {
+    transform: none !important;
+
+    box-shadow:
+        0 0 7px rgba(255, 166, 0, 0.95),
+        0 0 18px rgba(255, 166, 0, 0.75),
+        0 0 32px rgba(255, 166, 0, 0.45) !important;
+
+    outline: 1px solid #ffae00 !important;
+}
+
+.input-box:active,
+.input-box:focus-within {
+    border-color: #22c55e !important;
+
+    box-shadow:
+        0 0 7px rgba(34, 197, 94, 0.75),
+        0 0 15px rgba(34, 197, 94, 0.35) !important;
+}}
+
+
+/* ================================================= */
+/* SMALL MOBILE */
+/* ================================================= */
+
+@media (max-width: 480px) {
+
+    .contact {
+        padding: 85px 5% 40px;
+    }
+
+
+    /* ================= HEADING ================= */
+
+    .title h1 {
+        font-size: 25px;
+    }
+
+
+    .title h1 span {
+        font-size: 25px;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    .title p {
+        font-size: 13px;
+
+        line-height: 1.65;
+    }
+
+
+    /* ================= FORM ================= */
+
+    .contact-form {
+        padding: 17px;
+
+        border-radius: 16px;
+    }
+
+
+    .input-box {
+        gap: 10px;
+
+        padding: 0 12px;
+
+        margin-bottom: 16px;
+    }
+
+
+    .input-box input,
+    .input-box textarea {
+        font-size: 13px;
+    }
+
+
+    .send-btn {
+        font-size: 14px;
+
+        padding: 10px;
+
+        border-radius: 11px;
+    }
+
+
+    /* ================= INFO ================= */
+
+    .contact-info {
+        padding: 22px 17px;
+
+        border-radius: 16px;
+    }
+
+
+    .contact-info h2 {
+        font-size: 22px;
+    }
+
+
+    .contact-info p {
+        font-size: 13px;
+
+        line-height: 1.65;
+    }
+
+
+    .info div {
+        gap: 10px;
+
+        margin: 16px 0;
+    }
+
+
+    .info i {
+        width: 32px;
+        height: 32px;
+
+        font-size: 13px;
+    }
+
+
+    .info span {
+        font-size: 12px;
+    }
+
+
+    /* ================= SOCIAL ================= */
+
+    .social-icons {
+        margin-top: 25px;
+    }
+
+
+    .social-icons a {
+        width: 42px;
+        height: 42px;
+
+        margin-right: 6px;
+
+        font-size: 19px;
+    }
+
+}

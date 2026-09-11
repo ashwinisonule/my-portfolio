@@ -417,6 +417,7 @@
         font-size: 28px;
 
         line-height: 1.2;
+        padding: 10px 0 6px;
     }
 
 
@@ -606,12 +607,13 @@
 
     .title h1 {
         font-size: 25px;
+        padding-top: 12px;
+        
     }
 
 
     .title h1 span {
         font-size: 25px;
-
         letter-spacing: -0.8px;
     }
 

@@ -74,4 +74,39 @@ fetch("includes/header.html")
 
     });
 
+
+    // =========================
+    // LOGO TAP RING
+    // =========================
+
+    const logo =
+        document.querySelector("#header .brand-logo");
+
+
+    if (logo) {
+
+        // Logo वर touch/click केल्यावर ring ON
+        logo.addEventListener("click", (e) => {
+
+            e.stopPropagation();
+
+            logo.classList.add("tap-ring");
+
+        });
+
+
+        // Mobile touch साठी
+        logo.addEventListener("touchstart", (e) => {
+
+            e.stopPropagation();
+
+            logo.classList.add("tap-ring");
+
+        }, { passive: true });
+
+
+
+    }
+
 });
+

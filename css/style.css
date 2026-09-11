@@ -920,11 +920,28 @@ body {
     }
 
 
-    .name {
-        font-size: 29px;
+.name { 
+    display: inline-block; 
+    max-width: 100%; 
+    font-size: 29px; 
+    letter-spacing: -0.5px; 
+    white-space: nowrap; 
+    animation: nameRevealMobile 1s ease-out forwards; 
+}
 
-        letter-spacing: -0.5px;
+@keyframes nameRevealMobile {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+        clip-path: inset(0 100% 0 0);
     }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        clip-path: inset(0 0 0 0);
+    }
+}
 
 
     .role {

@@ -338,9 +338,17 @@
 @media (max-width: 768px) {
 
     #header header {
-        height: 70px;
-        padding: 0 5%;
-    }
+    height: 70px;
+    padding: 0;
+
+    position: fixed;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+
+    justify-content: initial;
+}
 
 
     /* ==============================
@@ -348,9 +356,13 @@
     ============================== */
 
     #header .brand-logo {
-        width: 100px;
-        height: 70px;
-    }
+    width: 100px;
+    height: 70px;
+
+    position: absolute;
+    left: 5%;
+    top: 0;
+}
 
 
     #header .brand-logo img {
@@ -373,17 +385,21 @@
     ============================== */
 
     #header .menu-toggle {
-        display: flex;
+    display: flex;
 
-        width: 42px;
-        height: 42px;
+    width: 42px;
+    height: 42px;
 
-        padding: 8px;
+    padding: 8px;
 
-        margin: 0;
+    margin: 0;
 
-        flex-shrink: 0;
-    }
+    flex-shrink: 0;
+
+    position: absolute;
+    right: 5%;
+    top: 14px;
+}
 
 
     #header .menu-toggle span {
@@ -556,20 +572,26 @@
 
 @media (max-width: 480px) {
 
-    #header header {
-        height: 65px;
-        padding: 0 4%;
-    }
+   #header header {
+    height: 65px;
+    padding: 0;
 
+    left: 0;
+    right: 0;
+    width: 100%;
+}
 
     /* ==============================
        LOGO
     ============================== */
 
     #header .brand-logo {
-        height: 65px;
-        width: 90px;
-    }
+    height: 65px;
+    width: 90px;
+
+    left: 4%;
+    top: 0;
+}
 
 
     #header .brand-logo img {
@@ -583,9 +605,13 @@
     ============================== */
 
     #header .menu-toggle {
-        width: 40px;
-        height: 40px;
-    }
+    width: 40px;
+    height: 40px;
+
+    position: absolute;
+    right: 4%;
+    top: 12px;
+}
 
 
     #header .menu-toggle span {

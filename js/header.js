@@ -76,37 +76,35 @@ fetch("includes/header.html")
 
 
     // =========================
-    // LOGO TAP RING
-    // =========================
+// LOGO TAP RING - MOBILE
+// =========================
 
-    const logo =
-        document.querySelector("#header .brand-logo");
+const logo = document.querySelector("#header .brand-logo");
 
+if (logo) {
 
-    if (logo) {
+    // Single tap
+    logo.addEventListener("touchstart", function (e) {
 
-        // Logo वर touch/click केल्यावर ring ON
-        logo.addEventListener("click", (e) => {
-
+        if (window.innerWidth <= 768) {
             e.stopPropagation();
 
             logo.classList.add("tap-ring");
+        }
 
-        });
-
-
-        // Mobile touch साठी
-        logo.addEventListener("touchstart", (e) => {
-
-            e.stopPropagation();
-
-            logo.classList.add("tap-ring");
-
-        }, { passive: true });
+    }, { passive: true });
 
 
+    // Tap anywhere else → remove ring
+    document.addEventListener("touchstart", function (e) {
 
-    }
+        if (!logo.contains(e.target)) {
+            logo.classList.remove("tap-ring");
+        }
+
+    }, { passive: true });
+
+}
 
 });
 

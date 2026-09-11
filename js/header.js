@@ -74,37 +74,34 @@ fetch("includes/header.html")
 
     });
 
-
-    // =========================
-// LOGO TAP RING - MOBILE
+// =========================
+// LOGO TAP RING
 // =========================
 
 const logo = document.querySelector("#header .brand-logo");
 
 if (logo) {
 
-    // Single tap
-    logo.addEventListener("touchstart", function (e) {
+    logo.addEventListener("click", function (e) {
 
         if (window.innerWidth <= 768) {
+            e.preventDefault();
             e.stopPropagation();
 
             logo.classList.add("tap-ring");
         }
 
-    }, { passive: true });
+    });
 
 
-    // Tap anywhere else → remove ring
-    document.addEventListener("touchstart", function (e) {
+    document.addEventListener("click", function (e) {
 
         if (!logo.contains(e.target)) {
             logo.classList.remove("tap-ring");
         }
 
-    }, { passive: true });
+    });
 
 }
-
 });
 

@@ -617,19 +617,43 @@ body {
        NAME
     ============================== */
 
-    .name {
-        width: 100%;
+    /* ==============================
+      NAME
+   ============================== */
 
-        font-size: clamp(32px, 10vw, 48px);
+.name {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
 
-        line-height: 1.1;
+    font-size: clamp(32px, 10vw, 48px);
 
-        letter-spacing: -1px;
+    line-height: 1.1;
 
-        word-break: normal;
+    letter-spacing: -1px;
 
-        overflow-wrap: break-word;
+    white-space: nowrap;
+
+    animation: nameRevealMobile 1s ease-out forwards;
+}
+
+
+/* MOBILE NAME ANIMATION */
+
+@keyframes nameRevealMobile {
+
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+        clip-path: inset(0 100% 0 0);
     }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        clip-path: inset(0 0 0 0);
+    }
+}
 
 
     /* ==============================
@@ -920,29 +944,15 @@ body {
     }
 
 
-.name { 
-    display: inline-block; 
-    max-width: 100%; 
-    font-size: 29px; 
-    letter-spacing: -0.5px; 
-    white-space: nowrap; 
-    animation: nameRevealMobile 1s ease-out forwards; 
-}
+@media (max-width: 360px) {
 
-@keyframes nameRevealMobile {
-    0% {
-        opacity: 0;
-        transform: translateY(25px);
-        clip-path: inset(0 100% 0 0);
+    .name {
+        font-size: 29px;
+        letter-spacing: -0.5px;
+        line-height: 1.08;
     }
 
-    100% {
-        opacity: 1;
-        transform: translateY(0);
-        clip-path: inset(0 0 0 0);
-    }
 }
-
 
     .role {
         font-size: 16px;

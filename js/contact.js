@@ -30,7 +30,7 @@ form.addEventListener("submit", function (e) {
     console.log("Sending:", templateParams);
 
     emailjs.send(
-        "service_rghzjvu",
+        "service_wtse4q8",
         "template_4pyncgr",
         templateParams
     )
